@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="../Lib018/Lib018.csproj" />
+    <ProjectReference Include="../Lib027/Lib027.csproj" />
+    <ProjectReference Include="../Lib052/Lib052.csproj" />
+  </ItemGroup>
+</Project>
